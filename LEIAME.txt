@@ -1,0 +1,31 @@
+TRABALHO TÉCNICO DE BANCO DE DADOS - UNIPAM
+Sistema: AgroCoop - Gestão de Cooperativa Agrícola
+Aluna: Daiane dos Santos Gondim - RA 26002311
+Professor: Fabricio Silva
+
+ESTRUTURA
+  Documentos/
+    Documentacao_AgroCoop.pdf  -> documento explicativo, documentação técnica,
+                                  regras de negócio, relatório de validação e
+                                  reflexão ética (formato ABNT)
+    Documentacao_AgroCoop.docx -> mesma documentação em Word
+    DER_AgroCoop.png           -> diagrama entidade-relacionamento completo
+  Scripts/
+    01_criacao_banco_DDL.sql   -> banco, 28 tabelas, chaves, restrições,
+                                  índices, 9 triggers e 2 stored procedures
+    02_insercao_dados_DML.sql  -> 442 registros de teste
+    03_testes_integridade.sql  -> 28 testes (FK, UNIQUE, CHECK, regras)
+    04_consultas_avancadas.sql -> 8 consultas com JOIN/GROUP BY/ORDER BY
+    05_dump_agrocoop.sql       -> dump completo (mysqldump)
+
+ORDEM DE EXECUÇÃO (MySQL 8.0.16+ ou MariaDB 10.4+)
+  mysql -u root < Scripts/01_criacao_banco_DDL.sql
+  mysql -u root < Scripts/02_insercao_dados_DML.sql
+  mysql -u root --force agrocoop < Scripts/03_testes_integridade.sql
+  mysql -u root agrocoop < Scripts/04_consultas_avancadas.sql
+
+  Ou restaurar tudo de uma vez:
+  mysql -u root < Scripts/05_dump_agrocoop.sql
+
+  O script 03 provoca erros de propósito; use --force (ou, no Workbench,
+  desative "Stop Script Execution on Errors").

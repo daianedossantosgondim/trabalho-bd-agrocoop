@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AgroCoop – Trabalho de Banco de Dados</title>
+  <style>
+    :root { --verde: #2E7D32; --texto: #1f2933; --cinza: #f3f5f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: var(--texto); background: var(--cinza); line-height: 1.5; }
+    header { background: var(--verde); color: #fff; padding: 48px 20px 40px; text-align: center; }
+    header h1 { margin: 0 0 8px; font-size: 32px; }
+    header p { margin: 4px 0; opacity: .92; }
+    main { max-width: 960px; margin: 0 auto; padding: 32px 20px 48px; }
+    .numeros { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 32px; }
+    .numero { background: #fff; border-radius: 8px; padding: 16px; text-align: center; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    .numero strong { display: block; font-size: 28px; color: var(--verde); }
+    h2 { border-bottom: 2px solid var(--verde); padding-bottom: 6px; }
+    .arquivos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+    .arquivo { display: block; background: #fff; border-radius: 8px; padding: 16px; text-decoration: none; color: inherit; box-shadow: 0 1px 4px rgba(0,0,0,.08); border-left: 4px solid var(--verde); }
+    .arquivo:hover { box-shadow: 0 3px 10px rgba(0,0,0,.15); }
+    .arquivo b { display: block; margin-bottom: 4px; }
+    .arquivo span { font-size: 14px; color: #52606d; }
+    figure { margin: 0; background: #fff; padding: 12px; border-radius: 8px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+    figure img { width: 100%; height: auto; display: block; }
+    figcaption { font-size: 14px; color: #52606d; margin-top: 8px; text-align: center; }
+    footer { text-align: center; font-size: 14px; color: #52606d; padding: 24px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AgroCoop</h1>
+    <p>Sistema de banco de dados para gestão de cooperativa agrícola</p>
+    <p>Daiane dos Santos Gondim – RA 26002311 · Prof. Fabricio Silva · UNIPAM 2026</p>
+  </header>
+
+  <main>
+    <section class="numeros">
+      <div class="numero"><strong>28</strong>tabelas</div>
+      <div class="numero"><strong>442</strong>registros de teste</div>
+      <div class="numero"><strong>9</strong>triggers</div>
+      <div class="numero"><strong>2</strong>procedures</div>
+      <div class="numero"><strong>28</strong>testes aprovados</div>
+      <div class="numero"><strong>8</strong>consultas avançadas</div>
+    </section>
+
+    <h2>Documentação</h2>
+    <div class="arquivos">
+      <a class="arquivo" href="Documentos/Documentacao_AgroCoop.pdf" target="_blank"><b>Documentação completa (PDF)</b><span>Explicativo, técnico, regras de negócio, validação e reflexão ética – ABNT</span></a>
+      <a class="arquivo" href="Documentos/DER_AgroCoop.png" target="_blank"><b>Diagrama ER (PNG)</b><span>Todas as tabelas, atributos e relacionamentos</span></a>
+    </div>
+
+    <h2>Scripts SQL</h2>
+    <div class="arquivos">
+      <a class="arquivo" href="Scripts/01_criacao_banco_DDL.sql" target="_blank"><b>01 – Criação (DDL)</b><span>Tabelas, chaves, restrições, índices, triggers e procedures</span></a>
+      <a class="arquivo" href="Scripts/02_insercao_dados_DML.sql" target="_blank"><b>02 – Inserção (DML)</b><span>442 registros fictícios de teste</span></a>
+      <a class="arquivo" href="Scripts/03_testes_integridade.sql" target="_blank"><b>03 – Testes de integridade</b><span>FK, UNIQUE, CHECK e regras de negócio</span></a>
+      <a class="arquivo" href="Scripts/04_consultas_avancadas.sql" target="_blank"><b>04 – Consultas avançadas</b><span>JOIN, GROUP BY, ORDER BY e análise de performance</span></a>
+      <a class="arquivo" href="Scripts/05_dump_agrocoop.sql" target="_blank"><b>05 – Dump completo</b><span>Backup gerado com mysqldump</span></a>
+    </div>
+
+    <h2>Diagrama Entidade-Relacionamento</h2>
+    <figure>
+      <a href="Documentos/DER_AgroCoop.png" target="_blank"><img src="Documentos/DER_AgroCoop.png" alt="Diagrama Entidade-Relacionamento do AgroCoop"></a>
+      <figcaption>Clique na imagem para ampliar</figcaption>
+    </figure>
+  </main>
+
+  <footer>Trabalho Técnico de Banco de Dados – Centro Universitário de Patos de Minas (UNIPAM)</footer>
+</body>
+</html>
